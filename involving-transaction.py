@@ -105,3 +105,18 @@ output(
     "Gas",
     transaction["gas"]
 )
+
+output(
+    "Signature",
+    len(signature)
+)
+
+if signature:
+    print(
+        "Contract interaction signed"
+    )
+
+print(
+    "Execution complete"
+)
+```
